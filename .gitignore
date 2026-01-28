@@ -1,0 +1,4 @@
+# temporary text files
+*.tmp
+*.log
+*.txt
