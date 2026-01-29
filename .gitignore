@@ -2,3 +2,11 @@
 *.tmp
 *.log
 *.txt
+
+# helper files
+.DS_Store
+*.sh
+temp.py
+
+# data files
+data/

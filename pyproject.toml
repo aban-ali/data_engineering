@@ -1,0 +1,12 @@
+[project]
+name = "docker-pyspark-etl"
+version = "0.1.0"
+description = "Dockerized PySpark ETL pipeline for learning data engineering"
+requires-python = ">=3.10"
+
+dependencies = [
+    "pyspark==3.5.0"
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,11 @@
+services:
+  spark:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    container_name: pyspark-etl
+    volumes:
+      - ./data:/app/data
+      - ./src:/app/src
+    # command: python src/main.py
+    command: bash

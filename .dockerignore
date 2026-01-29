@@ -1,0 +1,13 @@
+# .git
+.git
+.gitignore
+# __pycache__
+__pycache__
+*.pyc
+*.pyo
+
+# helper files
+.DS_Store
+*.sh
+temp.py
+*.txt
