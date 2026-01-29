@@ -10,3 +10,6 @@ temp.py
 
 # data files
 data/
+
+# compiled files
+__pycache__/
